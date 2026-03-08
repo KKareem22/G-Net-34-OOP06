@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "G-Net-34-OOP06": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
