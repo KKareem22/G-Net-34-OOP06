@@ -1,4 +1,7 @@
-﻿namespace G_Net_34_OOP06
+﻿using G_Net_34_OOP06.Part02;
+using G_Net_34_OOP06.Part02.Extenstion;
+
+namespace G_Net_34_OOP06
 {
     internal class Program
     {
@@ -93,6 +96,43 @@
             //"$20.00"
             #endregion
             #endregion
+            #endregion
+            #region Part02
+            //Ticket[] tickets =
+            //{
+            //    new StandardTicket("Inception",80m,"A5"),
+            //    new VIPTicket("Avengers",200m,true),
+            //    new IMAXTicket("Dune",100m,true)            
+            //};
+
+
+            //foreach (var ticket in tickets)
+            //{
+            //    ticket.BookTicket();
+            //}
+
+            //Cinema cinema = new Cinema();
+            //cinema.OpenCinema();
+            
+
+            //foreach (var ticket1 in tickets)
+            //{
+            //    cinema.AddTicket(ticket1);
+            //}
+            //Console.WriteLine("\n");
+            //cinema.PrintAll();
+            //Console.WriteLine("\n");
+
+            //cinema.ShowingStatistics();
+            //Console.WriteLine();
+            //Console.WriteLine("=======Extension Method: Receipt =======");
+            //Console.WriteLine($"{tickets[1].GetReceipt()}");
+            //Console.WriteLine();
+            //Console.WriteLine("=======Extension Method: Total Revenue=======");
+            //Console.WriteLine($" Total Revenue ={tickets.CalculateTotalRevenue()}");
+            //Console.WriteLine();
+            //cinema.ClosedCinema();
+            //Console.ReadLine();
             #endregion
         }
     }
